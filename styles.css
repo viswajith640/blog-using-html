@@ -1,0 +1,74 @@
+*{
+    background-color:;
+    margin: 0;
+    padding: 0;
+}
+/* styles.css */
+body{
+    background-color:aliceblue;
+}
+
+
+nav{
+    background-color:black;
+    color:white;
+    padding: 25px;
+    
+}
+
+
+li,h1,ul{
+    display: inline;
+
+}
+
+ul{
+    margin-left: 60%;
+}
+li{
+    color: white;
+    cursor: pointer;
+
+}
+li:hover{
+    color: blue;
+}
+.input{
+    width: 60%;
+    padding: 15%;
+}
+.small-image{
+    margin-top: 45px;
+     width: 250px;
+     height: 250px;
+     margin-right: 25px;
+     display:flexbox;
+     border-radius: 25px;
+     
+
+    }
+    input{
+        width:1000px;
+        padding: 8px;
+    }
+    .searchbar{
+        padding: 50px;
+        text-align: center;
+
+
+    }
+   .BOX{
+    border-color: lightcyan;
+    border-width: 4PX;
+    border-style:hidden;
+    margin-left: 20PX;
+    border-radius: 15PX;
+   }
+   .BOX{
+    color: black;
+   }
+    
+.BOX:hover{
+    color:blue;
+}
+
